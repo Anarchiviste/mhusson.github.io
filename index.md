@@ -8,7 +8,6 @@ title: Accueil
     <img src="{{ '/assets/matthieuportrait.jpg' | relative_url }}" width="200" style="border-radius: 8px;" alt="Matthieu Husson">
   </div>
   <div>
-    <h1 style="margin-top: 0;">Matthieu Husson</h1>
     <p><strong>CNRS Research Director</strong></p>
     <p>Laboratoire Temps Espace (LTE), Paris Observatory–PSL</p>
     <p>Astronomical cultures, digital humanities and the history of artificial intelligence.</p>
